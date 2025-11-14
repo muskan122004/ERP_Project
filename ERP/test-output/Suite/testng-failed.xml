@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="ERP.LogiTrackMobileTest">
+        <methods>
+          <include name="logisticMobile"/>
+        </methods>
+      </class> <!-- ERP.LogiTrackMobileTest -->
+      <class name="ERP.WebERPFlow">
+        <methods>
+          <include name="invoiceTest"/>
+        </methods>
+      </class> <!-- ERP.WebERPFlow -->
+      <class name="ERP.BRMAppAutomation">
+        <methods>
+          <include name="brm"/>
+        </methods>
+      </class> <!-- ERP.BRMAppAutomation -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

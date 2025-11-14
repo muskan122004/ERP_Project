@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [ERP_FullFlowSuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="FullFlow(failed)">
+    <classes>
+      <class name="ERP.WebERPFlow">
+        <methods>
+          <include name="runWebFlow"/>
+          <include name="runDesktopFlow"/>
+          <include name="runMobileFlow"/>
+        </methods>
+      </class> <!-- ERP.WebERPFlow -->
+    </classes>
+  </test> <!-- FullFlow(failed) -->
+</suite> <!-- Failed suite [ERP_FullFlowSuite] -->
